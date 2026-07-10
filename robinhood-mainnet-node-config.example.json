@@ -1,0 +1,58 @@
+{
+  "init": {
+    "genesis-json-file": "/home/user/robinhood-genesis.json"
+  },
+  "chain": {
+    "id": 4663,
+    "name": "Robinhood Chain",
+    "info-json": "[{\"chain-id\":4663,\"parent-chain-id\":1,\"parent-chain-is-arbitrum\":false,\"chain-name\":\"Robinhood Chain\",\"chain-config\":{\"chainId\":4663,\"homesteadBlock\":0,\"daoForkBlock\":null,\"daoForkSupport\":true,\"eip150Block\":0,\"eip150Hash\":\"0x0000000000000000000000000000000000000000000000000000000000000000\",\"eip155Block\":0,\"eip158Block\":0,\"byzantiumBlock\":0,\"constantinopleBlock\":0,\"petersburgBlock\":0,\"istanbulBlock\":0,\"muirGlacierBlock\":0,\"berlinBlock\":0,\"londonBlock\":0,\"clique\":{\"period\":0,\"epoch\":0},\"arbitrum\":{\"EnableArbOS\":true,\"AllowDebugPrecompiles\":false,\"DataAvailabilityCommittee\":false,\"InitialArbOSVersion\":51,\"InitialChainOwner\":\"0xc8451c5DE260E7ea1b879e7994967077e71230Ca\",\"GenesisBlockNum\":0,\"MaxCodeSize\":98304,\"MaxInitCodeSize\":196608}},\"rollup\":{\"bridge\":\"0xdf8755334ce7a73ccf6b581c02ea649ae3e864b3\",\"inbox\":\"0x1a07cc4bd17e0118bdb54d70990d2158abad7a2d\",\"sequencer-inbox\":\"0xbd0d173eeb87d57a09521c24388a12789f33ba96\",\"rollup\":\"0x23a19d23e89166adedbdcb432518ab01e4272d94\",\"validator-utils\":\"0x0000000000000000000000000000000000000000\",\"validator-wallet-creator\":\"0xb7fe37712e46f28c8f22ec4baa33a09fb8b52bd0\",\"stake-token\":\"0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2\",\"deployed-at\":24994238}}]"
+  },
+  "parent-chain": {
+    "id": 1,
+    "connection": {
+      "url": "<L1_EXECUTION_RPC_WITH_LOGS_BACK_TO_BLOCK_24994238>"
+    },
+    "blob-client": {
+      "beacon-url": "<L1_BEACON_URL_WITH_HISTORICAL_BLOBS_BACK_TO_SLOT_14263904>"
+    }
+  },
+  "http": {
+    "addr": "0.0.0.0",
+    "port": 8547,
+    "vhosts": [
+      "*"
+    ],
+    "corsdomain": [
+      "*"
+    ],
+    "api": [
+      "eth",
+      "net",
+      "web3",
+      "arb"
+    ]
+  },
+  "ws": {
+    "addr": "0.0.0.0",
+    "port": 8548,
+    "api": [
+      "eth",
+      "net",
+      "web3",
+      "arb"
+    ]
+  },
+  "node": {
+    "feed": {
+      "input": {
+        "url": "wss://feed.mainnet.chain.robinhood.com"
+      }
+    },
+    "staker": {
+      "enable": false
+    }
+  },
+  "execution": {
+    "forwarding-target": "https://rpc.mainnet.chain.robinhood.com"
+  }
+}

@@ -1,0 +1,17 @@
+services:
+  robinhood-nitro:
+    image: offchainlabs/nitro-node:v3.11.1-8512b8c
+    container_name: robinhood-nitro
+    restart: unless-stopped
+    ports:
+      - "8547:8547"   # HTTP RPC
+      - "8548:8548"   # WebSocket
+    volumes:
+      - ./data:/home/user/.arbitrum
+      - ./robinhood-mainnet-node-config.json:/home/user/node-config.json:ro
+      - ./robinhood-genesis.json:/home/user/robinhood-genesis.json:ro
+    command:
+      - --conf.file=/home/user/node-config.json
+      - --persistent.chain=/home/user/.arbitrum
+      # uncomment if your L1 RPC provider times out on large eth_getLogs scans:
+      # - --node.inbox-reader.max-blocks-to-read=250
